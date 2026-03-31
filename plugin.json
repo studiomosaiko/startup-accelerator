@@ -1,0 +1,20 @@
+{
+  "name": "startup-accelerator",
+  "version": "1.0.0",
+  "description": "Y Combinator-style startup advisor. From raw idea to launch-ready product using Lean Canvas, VPC, competitor analysis, MVP scoping, and go-to-market strategy.",
+  "author": "studiomosaiko",
+  "repository": "https://github.com/studiomosaiko/startup-accelerator",
+  "license": "MIT",
+  "keywords": [
+    "startup",
+    "business",
+    "lean-canvas",
+    "value-proposition",
+    "mvp",
+    "go-to-market",
+    "competitor-analysis",
+    "strategy",
+    "mentor",
+    "accelerator"
+  ]
+}

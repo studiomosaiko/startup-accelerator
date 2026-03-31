@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "plugin": "startup-accelerator",
+  "owner": "studiomosaiko",
+  "display_name": "Startup Accelerator",
+  "tagline": "From idea to launch in one session. YC-style mentorship for AI agents.",
+  "category": "business",
+  "featured": false,
+  "install_count": 0
+}
